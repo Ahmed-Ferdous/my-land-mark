@@ -1,0 +1,108 @@
+   
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/* coler style */
+
+.text-primary{
+  color: rgb(200, 128, 34);
+} 
+
+
+   /* Nave styles */
+   /* lala */
+   nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 200px;
+   }
+   .hadar{
+    background-image: url('../portfolio-resources/images/developer.png'), url(../portfolio-resources/images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+   }
+   .nav-taital{
+    font-weight: 800;
+    font-size: 45px;
+
+   }
+   nav ul li{
+    list-style-type: none;
+    margin-right: 50px;
+    
+   }
+   nav ul {
+    display: flex;
+   }
+   .dark-2{
+    color: #474747;
+   }
+nav li a{
+  text-decoration: none;
+}
+.youlo-2{
+  background-color: chocolate;
+  color: white;
+  font-weight: 800;
+  padding: 18px 37px;
+  border-radius: 7px;
+  font-size: medium;
+  border: none;
+}
+.banar-contant{
+  max-width: 580px;
+}
+.secondary-bg{
+  background-color: #FFF8F3;
+}
+.entey-2{
+
+  font-size: 40px;
+  width: 600;
+}
+.heading-2{
+  font-size: 80px;
+  font-weight: bold;
+
+}
+.banar-profile-pic{
+  width: 580px;
+
+}
+.banar{
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 35px 0px 239px;
+}
+.selaction-taital{
+  font-size: 35px;
+  font-weight: bold;
+  color: #181818;
+}
+.selaction-discription{
+  font-size: 18px;
+  color: rgb(176, 157, 157);
+}
+main{
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.about{
+  border-radius: 10px;
+  padding: 130px 150px;
+  text-align: center;
+  margin: 130px;
+
+}
+.ABOUT-item{
+  display: flex;
+  justify-self: unset;
+}
+.item-discription{
+  font-weight: 600;
+}
